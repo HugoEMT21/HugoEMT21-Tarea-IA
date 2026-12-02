@@ -1,0 +1,2 @@
+Toma una imagen gris, te explica que mira dicha imagen y la pasa a color
+utilizo otra para que pase de ingles a español.
