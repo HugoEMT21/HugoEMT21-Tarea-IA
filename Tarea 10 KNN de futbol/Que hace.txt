@@ -1,0 +1,23 @@
+Tome partidos de futbol y me dice que tan probable es que gane mexico contra otro equipo
+ 
+esto lo hace por medio de elo (todos inician en 1500) y localia ya que es un factor importante, usando los partidos anteriores e historial, simule 
+México vs Brasil, México vs Estados Unidos, Argentina vs México y España vs Inglaterra
+
+Local vs visitante
+
+
+Mexico vs Brazil
+Elo: Mexico 1842 - Brazil 1939
+Prediccion: Visitante
+
+Mexico vs United States
+Elo: Mexico 1842 - United States 1882
+Prediccion: Empate
+
+Argentina vs Mexico
+Elo: Argentina 2060 - Mexico 1842
+Prediccion: Local
+
+Spain vs England
+Elo: Spain 2107 - England 2028
+Prediccion: Local
